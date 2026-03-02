@@ -1,0 +1,3 @@
+# 忽略所有以这个adapters_开头的文件或目录
+adapters_*
+__pycache__/
